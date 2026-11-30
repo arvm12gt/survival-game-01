@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberkeep — Survive the Long Night</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0c1210;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #game {
+    width: min(100vw, 160vh);
+    height: min(62.5vw, 100vh);
+    image-rendering: auto;
+    background: #1d4e5f;
+    cursor: crosshair;
+  }
+  /* Headless self-test and error hooks; invisible in play. */
+  #test-output, #error-output {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<div id="test-output"></div>
+<div id="error-output"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
